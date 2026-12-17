@@ -1,0 +1,12 @@
+{
+  "name": "SpaceDebrisCapture (Jazzy + Harmonic)",
+  "dockerComposeFile": "../docker-compose.yml",
+  "service": "dev",
+  "workspaceFolder": "/ws",
+  "remoteUser": "ros",
+  "customizations": {
+    "vscode": {
+      "extensions": ["ms-python.python", "ms-vscode.cpptools"]
+    }
+  }
+}
